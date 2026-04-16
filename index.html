@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Tasks</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+<div class="app">
+  <div class="greeting">My Workspace</div>
+  <div class="title" id="dateTitle">Today's Tasks</div>
+
+  <div class="meta-row">
+    <div class="pill">
+      <div class="pill-dot" style="background:#a0f0c0"></div>
+      <span id="activeCount">0 active</span>
+    </div>
+    <div class="pill">
+      <div class="pill-dot" style="background:#ffd080"></div>
+      <span id="doneCount">0 done</span>
+    </div>
+  </div>
+
+  <div class="progress-header">
+    <span class="progress-label">Progress</span>
+    <span class="progress-pct" id="pctLabel">0%</span>
+  </div>
+
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <div class="input-card">
+    <input class="task-input" id="taskInput" type="text" placeholder="Add a new task…" maxlength="120"/>
+    <button class="add-btn" id="addBtn">+</button>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="active">Active</button>
+    <button class="filter-btn" data-filter="done">Done</button>
+  </div>
+
+  <div class="task-list" id="taskList"></div>
+
+  <div class="empty" id="emptyState">
+    <p>No tasks here — add one above!</p>
+  </div>
+
+  <div class="footer">
+    <button class="clear-btn" id="clearBtn">Clear completed</button>
+    <span class="footer-note" id="footerNote"></span>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
